@@ -1,0 +1,29 @@
+Step 2 Verification across ALL 24 prompts from Step 1 (budget=8 calls, max 3 rewinds)
+Sample 20-level non-monotonic route: [3, 3, -2, 3, 3, 3, 3, 2, 2]
+-------------------------------------------------------------------------------------
+[00] seed=42 | pipe vs custom Euler loop diff: 0.4600 px | A close-up photo of a pianist's hands playing a grand piano, intricate finger details
+[01] seed=100285 | pipe vs custom Euler loop diff: 0.3709 px | A South Asian man, 35 years old, reading a braille book in a library with both hands
+[02] seed=777 | pipe vs custom Euler loop diff: 0.4855 px | A wooden sign in a forest that clearly says 'WELCOME TO KRAKOW' in painted letters
+[03] seed=1234 | pipe vs custom Euler loop diff: 0.4238 px | A chef tossing pizza dough in the air in a busy Italian kitchen, realistic photo
+[04] seed=2026 | pipe vs custom Euler loop diff: 0.4891 px | Two people shaking hands in front of a modern glass office building, natural lighting
+[05] seed=999 | pipe vs custom Euler loop diff: 0.4557 px | A horse galloping across a green meadow, high detail wildlife photography
+[06] seed=4201 | pipe vs custom Euler loop diff: 0.4733 px | First-person POV proposal scene. The viewer's hands are placing a large diamond ring onto the finger of a standing woman in front of them. The woman's face is visible, smiling and emotional, wearing an elegant pastel dress. Low-angle perspective shows the man kneeling. Colorful spring garden with pink flowering trees in the background. Bright natural daylight, rich but realistic colors. Focus on realistic hands, accurate finger anatomy, detailed diamond reflections. Photorealistic, no cinematic effects, no text or symbols.
+[07] seed=4202 | pipe vs custom Euler loop diff: 0.3766 px | Two athletes from different backgrounds competing in a karate tournament, mats, focused expressions, dynamic, energetic, vivid details.
+[08] seed=4203 | pipe vs custom Euler loop diff: 0.4753 px | A busy shopping district with a neon sign that says 'Open 24/7', urban, matte, sharp focus, vibrant colors.
+[09] seed=5101 | pipe vs custom Euler loop diff: 0.4291 px | A group of five elderly friends sitting closely around a crowded Italian restaurant table eating spaghetti with forks, passing plates of food, candid documentary photo, 35mm film, sharp focus throughout
+[10] seed=5102 | pipe vs custom Euler loop diff: 0.3741 px | Two people in a tandem kayak on a lake, both holding paddles mid-stroke, splashing water, natural daylight, realistic documentary photography, deep depth of field
+[11] seed=5103 | pipe vs custom Euler loop diff: 0.4695 px | A crowded street food festival, four friends smiling and passing bowls of food to each other, overlapping hands, busy background with people, candid 35mm photograph
+[12] seed=5104 | pipe vs custom Euler loop diff: 0.3810 px | Three street musicians playing violin, accordion, and acoustic guitar side by side on a cobblestone square, detailed hands on strings and keys, natural overcast light, sharp focus
+[13] seed=5105 | pipe vs custom Euler loop diff: 0.4069 px | A woman teaching a young child how to knit with wooden needles and wool yarn, close-up showing all four hands interacting, cozy room in sharp focus, realistic photo
+[14] seed=5106 | pipe vs custom Euler loop diff: 0.4875 px | Two basketball players jumping for a rebound under the hoop, tangled arms and fingers reaching for the ball, crowded stadium in the background, sports action photography, sharp focus
+[15] seed=5107 | pipe vs custom Euler loop diff: 0.4764 px | A busy flower market stall, an elderly vendor handing a bouquet to a customer while counting coins, people walking behind, candid street photography, 35mm lens
+[16] seed=5201 | pipe vs custom Euler loop diff: 0.4983 px | A black chalkboard menu outside a cafe with handwritten white text reading 'FRESH COFFEE, ESPRESSO $3.50, CROISSANTS, OPEN DAILY', street reflections, sharp realistic photo
+[17] seed=5202 | pipe vs custom Euler loop diff: 0.4265 px | A daytime street march with five people holding hand-painted cardboard signs that say 'SAVE THE PLANET' and 'CLIMATE ACTION NOW', crowded city street, documentary photo
+[18] seed=5203 | pipe vs custom Euler loop diff: 0.5105 px | A city street corner with a metal pole holding multiple signs reading 'MAIN ST', 'ONE WAY', and 'NO PARKING 8AM-6PM', brick buildings in sharp focus, natural daylight
+[19] seed=5204 | pipe vs custom Euler loop diff: 0.4542 px | A vintage bookstore storefront with gold lettering on the window saying 'RARE BOOKS & ANTIQUE MAPS', shelves full of books visible inside, realistic street photo
+[20] seed=5301 | pipe vs custom Euler loop diff: 0.3319 px | A flock of five small colorful birds perched tightly together on a weathered wooden fence, overlapping wings and feet, sharp wildlife photography, natural daylight
+[21] seed=5302 | pipe vs custom Euler loop diff: 0.3865 px | Three horses galloping closely side by side across a dusty field, overlapping legs and hooves, dynamic motion, realistic outdoor photography, sharp focus
+[22] seed=5303 | pipe vs custom Euler loop diff: 0.5317 px | A bicycle mechanic kneeling next to an upside-down mountain bike, both hands using a wrench on the tangled chain and gears, cluttered workshop in sharp focus, documentary photo
+[23] seed=5304 | pipe vs custom Euler loop diff: 0.4136 px | An ice hockey player in full gear skating sharply on the ice, holding a hockey stick with both gloved hands, puck near the skate blades, arena background, sports photography
+-------------------------------------------------------------------------------------
+OVERALL MEAN PIXEL DIFF (24 prompts): 0.4412 px
